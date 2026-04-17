@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yangi Oʻzbekiston — Rasmiy Sayt</title>
+  <meta name="description" content="Yangi Oʻzbekiston haqida ma'lumot, yangiliklar, madaniyat, iqtisodiyot va turizm.">
+  <style>
+    :root{
+      --accent:
+      --accent2:#00a3ff;
+      --muted:#ffffff;
+      --bg:#f7f9fc;
+    }
+    *{box-sizing:border-box; margin:0; padding:0;}
+    body{
+      font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      line-height:1.6;
+      color:#fff;
+      background:url('thumb_4552_1090_490_0_0_crop (1).jpg') no-repeat center center/cover;
+      background-attachment: fixed;
+    }
+    .overlay{
+      background:rgba(0,0,0,0.2); /* minimal overlay */
+      min-height:100vh;
+      padding:24px;
+    }
+    .container{max-width:1100px;margin:0 auto;}
+    header{
+      background:rgba(0,0,0,0.4);
+      border-radius:14px;
+      padding:18px;
+      margin-top:20px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      box-shadow:0 6px 18px rgba(2,6,23,0.3);
+    }
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{
+      width:52px;height:52px;
+      border-radius:8px;
+      background:linear-gradient(135deg,var(--accent),var(--accent2));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      font-weight:700;
+      transition:transform 0.3s;
+    }
+    .logo:hover{transform:rotate(15deg) scale(1.1);}
+    nav a{
+      margin-left:14px;color:var(--muted);
+      text-decoration:none;font-weight:600;
+      position:relative;
+      transition:color 0.3s;
+    }
+    nav a::after{
+      content:'';position:absolute;width:0%;height:2px;background:var(--accent2);bottom:-4px;left:0;transition:width 0.3s;
+    }
+    nav a:hover::after{width:100%;}
+    nav a:hover{color:var(--accent2);}
+    .hero{
+      display:grid;grid-template-columns:1fr 420px;
+      gap:28px;margin-top:22px;
+    }
+    .card{
+      background:rgba(0,0,0,0.4);
+      border-radius:12px;
+      padding:26px;
+      box-shadow:0 6px 18px rgba(2,6,23,0.3);
+      transition:transform 0.3s, background 0.3s;
+    }
+    .card:hover{
+      transform:translateY(-6px);
+      background:rgba(0,0,0,0.5);
+    }
+    .hero h1{
+      font-size:28px;
+      margin:0 0 12px;
+      background:linear-gradient(90deg,var(--accent),var(--accent2));
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      animation:textGradient 5s ease infinite;
+    }
+    @keyframes textGradient{
+      0%{background-position:0% 50%}
+      50%{background-position:100% 50%}
+      100%{background-position:0% 50%}
+    }
+    .lead{color:#e0e0e0;margin-bottom:18px;transition:color 0.3s;}
+    .lead:hover{color:#fff;}
+    .cta{
+      display:inline-block;
+      background:var(--accent);
+      color:white;
+      padding:10px 16px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:700;
+      transition:background 0.3s, transform 0.3s;
+    }
+    .cta:hover{background:var(--accent2);transform:scale(1.05);}
+    .stats{display:flex;gap:12px;margin-top:18px}
+    .stat{
+      background:rgba(0,0,0,0.3);
+      padding:12px;
+      border-radius:10px;
+      text-align:center;
+      flex:1;
+      transition:transform 0.3s, background 0.3s;
+    }
+    .stat:hover{transform:scale(1.05);background:rgba(0,0,0,0.45);}
+    section{margin-top:18px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .feature{
+      padding:18px;
+      border-radius:10px;
+      background:rgba(0,0,0,0.3);
+      transition:transform 0.3s, background 0.3s;
+    }
+    .feature:hover{transform:translateY(-5px);background:rgba(0,0,0,0.45);}
+    footer{margin:28px 0;text-align:center;color:#e0e0e0}
+    @media (max-width:900px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.container{padding:18px}}
+    @media (max-width:600px){.grid{grid-template-columns:1fr}.nav-mobile{display:none}nav a{display:none}}
+    input,textarea{
+      background:rgba(0,0,0,0.3);color:white;border:none;transition:background 0.3s;
+    }
+    input:hover,textarea:hover{background:rgba(0,0,0,0.45);}
+    input::placeholder,textarea::placeholder{color:#ddd}
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <div class="container">
+      <header>
+        <div class="brand">
+          <div class="logo">UZ</div>
+          <div>
+            <div style="font-weight:800">Yangi Oʻzbekiston</div>
+            <div style="font-size:12px;color:#ddd">Rasmiy namunaviy sayti</div>
+          </div>
+        </div>
+        <nav>
+          <a href="#about">Haqida</a>
+          <a href="#madaniyat">Madaniyat</a>
+          <a href="#iqtisod">Iqtisod</a>
+          <a href="#turizm">Turizm</a>
+          <a href="#boglanish">Bog'lanish</a>
+        </nav>
+      </header>
+
+      <div class="hero">
+        <div class="card">
+          <h1>Yangi Oʻzbekiston — kelajak sari bir qadam</h1>
+          <p class="lead">Oʻzbekistonning madaniy merosi, iqtisodiy imkoniyatlari va turizm salohiyatini tanishtiruvchi namunaviy sayt.</p>
+          <a class="cta" href="#about">Batafsil</a>
+          <div class="stats">
+            <div class="stat"><div style="font-weight:800">12</div><div style="font-size:12px;color:#ddd">viloyat</div></div>
+            <div class="stat"><div style="font-weight:800">36 mln+</div><div style="font-size:12px;color:#ddd">aholi</div></div>
+            <div class="stat"><div style="font-weight:800">100+</div><div style="font-size:12px;color:#ddd">madaniy joy</div></div>
+          </div>
+        </div>
+
+        <aside class="card" style="display:flex;flex-direction:column;gap:12px;align-items:stretch">
+          <div>
+            <strong>So'nggi yangiliklar</strong>
+            <ul style="padding-left:18px;color:#ddd;margin-top:8px">
+              <li>Yangi investitsiya loyihalari — 2025</li>
+              <li>Madaniyat festivali rejalashtirilmoqda</li>
+              <li>Turizm marshrutlari yangilandi</li>
+            </ul>
+          </div>
+          <div style="background:rgba(0,0,0,0.3);padding:12px;border-radius:8px">
+            <strong>Kontakt</strong>
+            <div style="font-size:13px;color:#ddd;margin-top:8px">E: info@yangiuzbekiston.uz<br>T: +998 71 200 00 00</div>
+          </div>
+        </aside>
+      </div>
+
+      <section id="about">
+        <div class="card">
+          <h2>Haqida</h2>
+          <p class="lead">Oʻzbekistonning zamonaviy yutuqlari, tarixiy merosi va kelajak rejalarini jamlagan namunaviy loyiha.</p>
+        </div>
+      </section>
+
+      <section id="madaniyat">
+        <div class="card">
+          <h2>Madaniyat va meros</h2>
+          <div class="grid" style="margin-top:12px">
+            <div class="feature"><h3>Tarixiy joylar</h3><p class="lead">Samarqand, Buxoro, Xiva va boshqa tarixiy shaharlar.</p></div>
+            <div class="feature"><h3>Adabiyot</h3><p class="lead">Oʻzbek adabiyoti va zamonaviy ijodkorlar.</p></div>
+            <div class="feature"><h3>San'at</h3><p class="lead">Rassomlik, musiqa va milliy hunarmandchilik.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="iqtisod">
+        <div class="card">
+          <h2>Iqtisodiyot va investitsiyalar</h2>
+          <p class="lead">Investitsiya imkoniyatlari, sanoat loyihalari va kichik biznes uchun qo'llanmalar.</p>
+        </div>
+      </section>
+
+      <section id="turizm">
+        <div class="card">
+          <h2>Turizm</h2>
+          <p class="lead">Mashhur marshrutlar, sayyohlik xizmatlari va mahalliy qo'llanmalar.</p>
+        </div>
+      </section>
+
+      <section id="boglanish">
+        <div class="card">
+          <h2>Bog'lanish</h2>
+          <form onsubmit="event.preventDefault();alert('Form yuborildi (namuna).');" style="margin-top:12px">
+            <input required placeholder="Ismingiz" style="width:100%;padding:10px;border-radius:8px;margin-bottom:8px">
+            <input required placeholder="Email" style="width:100%;padding:10px;border-radius:8px;margin-bottom:8px">
+            <textarea required placeholder="Xabar" style="width:100%;padding:10px;border-radius:8px;margin-bottom:8px"></textarea>
+            <button class="cta" type="submit">Yuborish</button>
+          </form>
+        </div>
+      </section>
+
+      <footer>
+        <div style="font-weight:700">Yangi Oʻzbekiston</div>
+        <div style="font-size:13px;color:#ddd;margin-top:6px">Muallif: AzamatWebStudio· &copy; 2025</div>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
